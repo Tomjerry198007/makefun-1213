@@ -1,19 +1,18 @@
-# Wallet Yelp review entry, emitted word for word.
-# Empty, allegedly, until sneakers appear.
+# One-line review of being human, delivered unchanged.
+# Sleep sold separately, apparently.
 from pathlib import Path
 
-VERDICT = (
-    "★★☆☆☆ Owner calls me empty, then finds money for limited-edition "
-    "sneakers, three streaming apps, and a 'small' 2 a.m. snack order. "
-    "I am not a wallet; I am evidence."
+RATING = (
+    "Great graphics and snacks, but the tutorial is missing, sleep is DLC, "
+    "and everyone pretends the bugs are personality. 3/5 stars"
 )
 
 
-def hand_over() -> None:
-    out_file = Path("/output/entry.txt")
-    out_file.parent.mkdir(parents=True, exist_ok=True)
-    out_file.write_text(VERDICT, encoding="utf-8")
+def publish() -> None:
+    target_path = Path("/output/entry.txt")
+    target_path.parent.mkdir(parents=True, exist_ok=True)
+    target_path.write_text(RATING, encoding="utf-8")
 
 
 if __name__ == "__main__":
-    hand_over()
+    publish()
