@@ -1,19 +1,19 @@
-# Game character Yelp review entry, printed exactly as drafted.
-# The hero speaks; the player takes the blame.
+# Wallet Yelp review entry, emitted word for word.
+# Empty, allegedly, until sneakers appear.
 from pathlib import Path
 
-REVIEW = (
-    "★★☆☆☆ He looted my corpse for a hat, ignored my tragic backstory, "
-    "then blamed me for the boss fight he started while eating noodles. "
-    "Would respawn for someone else."
+VERDICT = (
+    "★★☆☆☆ Owner calls me empty, then finds money for limited-edition "
+    "sneakers, three streaming apps, and a 'small' 2 a.m. snack order. "
+    "I am not a wallet; I am evidence."
 )
 
 
-def deliver() -> None:
-    destination = Path("/output/entry.txt")
-    destination.parent.mkdir(parents=True, exist_ok=True)
-    destination.write_text(REVIEW, encoding="utf-8")
+def hand_over() -> None:
+    out_file = Path("/output/entry.txt")
+    out_file.parent.mkdir(parents=True, exist_ok=True)
+    out_file.write_text(VERDICT, encoding="utf-8")
 
 
 if __name__ == "__main__":
-    deliver()
+    hand_over()
